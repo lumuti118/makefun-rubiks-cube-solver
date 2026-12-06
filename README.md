@@ -9,11 +9,11 @@ strings it can find in the half-turn metric, in a single 60-second run.
 
 ## Local score (practice set)
 
-**677,600** of 1,000,000 — `grade-local --driver process`, all 10 instances
-answered, both executions byte-identical, ~18 s wall on this machine.
+**668,504** of 1,000,000 — `grade-local --driver process`, all 10 instances
+answered, both executions byte-identical, ~15–22 s wall on this machine.
 
-Solution lengths per instance: i001 20, i002 20, i003 19, i004 21, i005 19,
-i006 19, i007 20, i008 18, i009 19, i010 20
+Solution lengths per instance: i001 20, i002 20, i003 20, i004 21, i005 19,
+i006 20, i007 20, i008 18, i009 19, i010 20
 (par 16, 14, 15, 14, 16, 14, 16, 15, 15, 15).
 
 ## Run it
@@ -67,5 +67,6 @@ Two-phase search tops out here: the phase-2 pruning bound underestimates
 the exact phase-2 distance by 2–3 moves on most states, so the shortest
 totals this search reaches on the practice set are 18–21 moves, against
 the leaderboard's 15–18 (near-optimal). A 500,000,000-node run reaches
-697,332; the 400,000,000-node budget above was chosen to keep the wall
-near 20 s, well inside the 60 s limit on a slower grader machine.
+697,332 and a 400,000,000-node run 677,600; the 300,000,000-node budget
+above was chosen to keep the wall near a third of the 60 s limit, with
+room for a slower grader machine.

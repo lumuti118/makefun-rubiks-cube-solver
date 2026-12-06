@@ -24,7 +24,7 @@
 // Date, no Math.random, no environment-dependent order. Two runs write
 // byte-identical files.
 //
-// Budgets (node counts): 400,000,000 search nodes for the whole set,
+// Budgets (node counts): 300,000,000 search nodes for the whole set,
 // 500,000 nodes per phase-2 attempt. Table build is a one-off (~1.5 s).
 
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -810,7 +810,7 @@ function scanImprove(cube: Cube, targetLen: number, d1list: number[], leafCap: n
 //      first, while the run budget lasts.
 // The run budget is spent in that fixed order, so the result depends only
 // on the input cubes, never on timing or machine speed.
-const TOTAL_NODES = 400_000_000;
+const TOTAL_NODES = 300_000_000;
 const LEAF_CAP = 500_000;
 const SAFETY_CAP = 10_000_000;
 const D1_LIST = [9, 10, 11, 12];
